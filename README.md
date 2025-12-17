@@ -1,56 +1,85 @@
-# React Project
+# ⚛️ React Admin Dashboard (CMS)
 
-یک پروژه‌ی **داشبورد مدیریتی (CMS)** که با **React** توسعه داده شده و به‌صورت کامل **ریسپانسیو** طراحی شده است. این پروژه دارای **بک‌اند اختصاصی** بوده و به شکل **Single Page Application (SPA)** پیاده‌سازی شده است. همچنین از **تم دارک و لایت** پشتیبانی می‌کند تا تجربه کاربری بهتری را در شرایط مختلف فراهم کند.
+یک پروژه‌ی **داشبورد مدیریتی (CMS)** توسعه‌داده‌شده با **React** که به‌صورت کامل **Responsive** و مدرن طراحی شده است. این پروژه به شکل **Single Page Application (SPA)** پیاده‌سازی شده و از **تم تاریک و روشن** پشتیبانی می‌کند. همچنین به یک **بک‌اند اختصاصی** متصل می‌شود و برای سناریوهای واقعی مدیریت داده مناسب است.
+
+---
 
 ## 🚀 Features
 
-* ⚛️ توسعه داده شده با React
+* ⚛️ توسعه داده شده با **React**
 * 📊 داشبورد مدیریتی کامل (CMS)
-* 🌗 پشتیبانی از تم **Dark / Light**
-* 📱 طراحی کاملاً **Responsive**
+* 🌗 پشتیبانی از **Dark / Light Mode**
+* 📱 طراحی کاملاً **Responsive** (Desktop / Tablet / Mobile)
 * 🧭 معماری **SPA** با ناوبری سریع
-* 👥 مدیریت کاربران
+* 👥 مدیریت کاربران (CRUD)
 * 📦 مدیریت محصولات (افزودن، ویرایش، حذف)
-* 📈 نمایش آمار و نمودارها
-* 🔐 اتصال به بک‌اند اختصاصی
- 
-### در این بخش، نمونه‌هایی از محیط کاربری پروژه در حالت‌های مختلف نمایش داده شده است
-
-
-
-### 🔹 داشبورد – Dark Mode
-
-![Dashboard Dark Mode](./screenshots/dashboard-dark-fullsize.png)
-![Dashboard Dark Mode](./screenshots/dashboard-dark-midsize.png)
-![Dashboard Dark Mode](./screenshots/dashboard-dark-smallsize.png)
-
-این تصویر نمای کلی داشبورد مدیریتی در حالت دارک را نشان می‌دهد که شامل کارت‌های آماری، نمودارها و لیست کاربران است.
+* 📈 نمایش آمار، کارت‌های آماری و نمودارها
 
 ---
 
-### 🔹 داشبورد – Light Mode
+## 🎨 UI Preview
 
-![Dashboard Light Mode](./screenshots/dashboard-light-fullsize.png)
-![Dashboard Light Mode](./screenshots/dashboard-light-midsize.png)
-![Dashboard Light Mode](./screenshots/dashboard-light-smallsize.png)
+در این بخش، نمونه‌هایی از محیط کاربری پروژه در اندازه‌ها و حالت‌های مختلف نمایش داده شده است.
 
-در این حالت، رابط کاربری با تم روشن نمایش داده می‌شود که برای استفاده در محیط‌های پرنور مناسب‌تر است.
+### 🔹 Dashboard – Dark Mode
+
+<p align="center">
+  <img src="public/screenshots/dashboard-dark-fullsize.png" width="800" alt="Dashboard Dark Full" />
+</p>
+
+<p align="center">
+  <img src="public/screenshots/dashboard-dark-midsize.png" width="350" alt="Dashboard Dark Tablet" />
+  <img src="public/screenshots/dashboard-dark-smallsize.png" width="250" alt="Dashboard Dark Mobile" />
+</p>
+
+نمای کلی داشبورد مدیریتی در حالت دارک شامل کارت‌های آماری، نمودارها و لیست کاربران.
 
 ---
 
-### 🔹 صفحه مدیریت محصولات
+### 🔹 Dashboard – Light Mode
 
-![Products Management](./screenshots/products.png)
+<p align="center">
+  <img src="public/screenshots/dashboard-light-fullsize.png" width="800" alt="Dashboard Light Full" />
+</p>
 
-در این بخش امکان افزودن، ویرایش و حذف محصولات به همراه نمایش تصویر، قیمت و موجودی فراهم شده است.
+<p align="center">
+  <img src="public/screenshots/dashboard-light-midsize.png" width="350" alt="Dashboard Light Tablet" />
+  <img src="public/screenshots/dashboard-light-smallsize.png" width="250" alt="Dashboard Light Mobile" />
+</p>
 
+در این حالت، رابط کاربری با تم روشن نمایش داده می‌شود که برای محیط‌های پرنور مناسب‌تر است.
+
+---
+
+### 🔹 Products Management
+
+<p align="center">
+  <img src="public/screenshots/products.png" width="800" alt="Products Management" />
+</p>
+
+امکان افزودن، ویرایش و حذف محصولات به همراه نمایش تصویر، قیمت و موجودی.
+
+---
+
+### 🔹 Users Management
+
+<p align="center">
+  <img src="public/screenshots/users.png" width="800" alt="Users Management" />
+</p>
+
+مدیریت کاربران شامل افزودن، ویرایش، حذف و مشاهده اطلاعات کاربران.
+
+---
 
 ## 🛠️ Tech Stack
 
 * **React**
-* **JavaScript (ES6+) / TypeScript** *(if applicable)*
-* **CSS / Tailwind / Styled Components** *(update as needed)*
+* **React-bootstrap**
+* **JavaScript (ES6+)**
+* **CSS**
 * **Node.js & npm**
+
+---
 
 ## 📦 Installation
 
@@ -58,7 +87,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/VfarzadV/training-react-cms
-cd your-repo-name
+cd training-react-cms
 ```
 
 Install dependencies:
@@ -66,6 +95,8 @@ Install dependencies:
 ```bash
 npm install
 ```
+
+---
 
 ## ▶️ Running the Project
 
@@ -81,6 +112,8 @@ The app will run at:
 http://localhost:3000
 ```
 
+---
+
 ## 🏗️ Build for Production
 
 ```bash
@@ -88,6 +121,8 @@ npm run build
 ```
 
 This creates an optimized production build in the `build/` folder.
+
+---
 
 ## 📁 Project Structure
 
@@ -103,13 +138,7 @@ src/
 └── index.js
 ```
 
-## 🧪 Testing
-
-Run tests using:
-
-```bash
-npm test
-```
+---
 
 ## 🌍 Environment Variables
 
@@ -119,10 +148,9 @@ Create a `.env` file in the root directory:
 REACT_APP_API_URL=your_api_url_here
 ```
 
-> Note: Environment variables must start with `REACT_APP_`.
+> Environment variables must start with `REACT_APP_`.
 
-## 📸 Screenshots
-
+---
 
 ## 🤝 Contributing
 
@@ -134,15 +162,19 @@ Contributions are welcome!
 4. Push to the branch (`git push origin feature/YourFeature`)
 5. Open a Pull Request
 
+---
+
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
+
+---
 
 ## 🙌 Acknowledgements
 
 * React Documentation
-* Open-source libraries used in this project
+* Open‑source libraries used in this project
 
 ---
 
-Feel free to customize this README to better fit your project 🚀
+⭐ اگر این پروژه برات مفید بود، خوشحال می‌شم بهش Star بدی!
