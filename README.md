@@ -1,70 +1,148 @@
-# Getting Started with Create React App
+# React Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+یک پروژه‌ی **داشبورد مدیریتی (CMS)** که با **React** توسعه داده شده و به‌صورت کامل **ریسپانسیو** طراحی شده است. این پروژه دارای **بک‌اند اختصاصی** بوده و به شکل **Single Page Application (SPA)** پیاده‌سازی شده است. همچنین از **تم دارک و لایت** پشتیبانی می‌کند تا تجربه کاربری بهتری را در شرایط مختلف فراهم کند.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+* ⚛️ توسعه داده شده با React
+* 📊 داشبورد مدیریتی کامل (CMS)
+* 🌗 پشتیبانی از تم **Dark / Light**
+* 📱 طراحی کاملاً **Responsive**
+* 🧭 معماری **SPA** با ناوبری سریع
+* 👥 مدیریت کاربران
+* 📦 مدیریت محصولات (افزودن، ویرایش، حذف)
+* 📈 نمایش آمار و نمودارها
+* 🔐 اتصال به بک‌اند اختصاصی
+ 
+### در این بخش، نمونه‌هایی از محیط کاربری پروژه در حالت‌های مختلف نمایش داده شده است
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🔹 داشبورد – Dark Mode
 
-### `npm test`
+![Dashboard Dark Mode](./screenshots/dashboard-dark-fullsize.png)
+![Dashboard Dark Mode](./screenshots/dashboard-dark-midsize.png)
+![Dashboard Dark Mode](./screenshots/dashboard-dark-smallsize.png)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+این تصویر نمای کلی داشبورد مدیریتی در حالت دارک را نشان می‌دهد که شامل کارت‌های آماری، نمودارها و لیست کاربران است.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🔹 داشبورد – Light Mode
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+![Dashboard Light Mode](./screenshots/dashboard-light-fullsize.png)
+![Dashboard Light Mode](./screenshots/dashboard-light-midsize.png)
+![Dashboard Light Mode](./screenshots/dashboard-light-smallsize.png)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+در این حالت، رابط کاربری با تم روشن نمایش داده می‌شود که برای استفاده در محیط‌های پرنور مناسب‌تر است.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 🔹 صفحه مدیریت محصولات
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+![Products Management](./screenshots/products.png)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+در این بخش امکان افزودن، ویرایش و حذف محصولات به همراه نمایش تصویر، قیمت و موجودی فراهم شده است.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+## 🛠️ Tech Stack
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+* **React**
+* **JavaScript (ES6+) / TypeScript** *(if applicable)*
+* **CSS / Tailwind / Styled Components** *(update as needed)*
+* **Node.js & npm**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📦 Installation
 
-### Code Splitting
+Clone the repository:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+git clone https://github.com/VfarzadV/training-react-cms
+cd your-repo-name
+```
 
-### Analyzing the Bundle Size
+Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm install
+```
 
-### Making a Progressive Web App
+## ▶️ Running the Project
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Start the development server:
 
-### Advanced Configuration
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The app will run at:
 
-### Deployment
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🏗️ Build for Production
 
-### `npm run build` fails to minify
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This creates an optimized production build in the `build/` folder.
+
+## 📁 Project Structure
+
+```
+src/
+├── components/      # Reusable UI components
+├── pages/           # Page-level components
+├── hooks/           # Custom React hooks
+├── services/        # API and external services
+├── utils/           # Helper functions
+├── assets/          # Images, icons, styles
+├── App.js
+└── index.js
+```
+
+## 🧪 Testing
+
+Run tests using:
+
+```bash
+npm test
+```
+
+## 🌍 Environment Variables
+
+Create a `.env` file in the root directory:
+
+```
+REACT_APP_API_URL=your_api_url_here
+```
+
+> Note: Environment variables must start with `REACT_APP_`.
+
+## 📸 Screenshots
+
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/YourFeature`)
+3. Commit your changes (`git commit -m 'Add YourFeature'`)
+4. Push to the branch (`git push origin feature/YourFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 🙌 Acknowledgements
+
+* React Documentation
+* Open-source libraries used in this project
+
+---
+
+Feel free to customize this README to better fit your project 🚀
