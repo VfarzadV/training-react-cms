@@ -1,0 +1,10 @@
+.main {
+    flex: 4;
+    padding: 20px;
+    padding-left: 280px;
+}
+@media (max-width: 870px) {
+  .main {
+    padding: 20px;
+}
+}

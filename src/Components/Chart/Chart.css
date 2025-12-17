@@ -1,0 +1,88 @@
+.charts {
+  margin-top: 30px;
+  display: flex;
+  background-color: var(--card);
+  padding: 22px;
+  border-radius: 26px;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.4);
+}
+.Line_charts {
+  width: 80% !important;
+}
+.Doughnut_chart {
+  width: 18% !important;
+  height: 100% !important;
+}
+
+@media (max-width: 1350px) {
+  .charts {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    height: 830px !important;
+  }
+
+  .Line_charts {
+    height: 450px !important;
+    width: 95% !important;
+    margin: 0 auto;
+  }
+  .Doughnut_chart {
+    margin: 0 auto;
+    width: 300px !important;
+    height: 300px !important;
+  }
+
+  .Doughnut_chart {
+    margin-top: 6px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .Line_charts {
+    height: 400px !important;
+    width: 90% !important;
+    margin: 0 auto;
+  }
+  .Doughnut_chart {
+    margin: 0 auto;
+    margin-top: 0px;
+    width: 270px !important;
+    height: 270px !important;
+  }
+  .charts {
+    height: 760px !important;
+  }
+}
+@media (max-width: 1150px) {
+  .Line_charts {
+    height: 300px !important;
+    width: 90% !important;
+    margin: 0 auto;
+  }
+  .Doughnut_chart {
+    margin: 0 auto;
+    margin-top: 0px;
+    width: 200px !important;
+    height: 200px !important;
+  }
+  .charts {
+    height: 570px !important;
+  }
+}
+@media (max-width: 500px) {
+  .Line_charts {
+    height: 230px !important;
+    width: 95% !important;
+    margin: 0 auto;
+  }
+  .Doughnut_chart {
+    margin: 0 auto;
+    margin-top: 0px;
+    width: 170px !important;
+    height: 170px !important;
+  }
+  .charts {
+    height: 480px !important;
+  }
+}

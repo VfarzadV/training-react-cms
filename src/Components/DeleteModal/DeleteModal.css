@@ -1,0 +1,68 @@
+.delete-modal {
+  background-color: var(--white);
+  padding: 50px;
+  text-align: center;
+}
+
+.delete-modal h1 {
+  font-size: 2rem;
+}
+
+.delete-modal-btns {
+  display: flex;
+  column-gap: 20px;
+}
+
+.delete-btn {
+  width: 100%;
+  margin-top: 30px;
+  font-size: 1.3rem;
+  padding: 20px 0;
+  border: none;
+  outline: none;
+}
+
+.delete-modal-accept-btn {
+  background-color: var(--blue);
+  color: var(--white);
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .delete-modal {
+    padding: 44px;
+  }
+  .delete-modal h1 {
+    font-size: 1.7rem;
+  }
+  .delete-btn {
+    font-size: 1.1rem;
+    padding: 16px 0;
+  }
+}
+@media (max-width: 780px) {
+  .delete-modal {
+    padding: 38px;
+  }
+  .delete-modal h1 {
+    font-size: 1.4rem;
+  }
+  .delete-btn {
+    margin-top: 26px;
+    font-size: 1rem;
+    padding: 16px 0;
+  }
+}
+@media (max-width: 480px) {
+  .delete-modal {
+    padding: 34px;
+  }
+  .delete-modal h1 {
+    font-size: 1.2rem;
+  }
+  .delete-btn {
+    margin-top: 24px;
+    font-size: 1rem;
+    padding: 14px 0;
+  }
+}

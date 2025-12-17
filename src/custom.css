@@ -1,0 +1,33 @@
+@import "./reset.css";
+
+@font-face {
+    font-family: sans-serif;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --white: #f0f0f0;
+    --white-50: #c8c8c8;
+    --blue: #280673;
+    --text-color: #111111;
+    --muted: #858585;
+    --card: #c4c4c4;
+}
+
+.dark {
+    --white: #111317;
+    --white-50: #000;
+    --blue: #777; 
+    --text-color: #e5d2b1;
+    --muted: #94a3b8;
+    --card: #0a0c11;
+}
+body {
+    background-color: var(--white-50);
+    display: flex;
+    color: var(--text-color);
+}
+
+*, body, html {
+    font-family: 'Poppins', sans-serif;
+}

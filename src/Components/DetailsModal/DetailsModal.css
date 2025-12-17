@@ -1,0 +1,17 @@
+.details-modal {
+    padding: 30px;
+    background-color: var(--white);
+    font-size: 1.3rem;
+}
+@media (max-width: 1200px) {
+  .details-modal {
+    padding: 28px;
+    font-size: 1.2rem;
+}
+}
+@media (max-width: 600px) {
+  .details-modal {
+    padding: 24px;
+    font-size: 1rem;
+}
+}
